@@ -1,0 +1,28 @@
+
+
+#EXTM3U
+#EXTIMG:https://raw.githubusercontent.com/LaQuay/TDTChannels/master/common/img/logo.png
+
+# --- CANALES DE ESPAÑA ---
+#EXTINF:-1 group-title="ESPAÑA" tvg-logo="https://raw.githubusercontent.com/LaQuay/TDTChannels/master/common/img/tve1.png", La 1
+https://rtvelivestream-shls.akamaized.net/hls/live/2043149/la1_main/bitrate_2.m3u8
+
+#EXTINF:-1 group-title="ESPAÑA" tvg-logo="https://raw.githubusercontent.com/LaQuay/TDTChannels/master/common/img/la2.png", La 2
+https://rtvelivestream-shls.akamaized.net/hls/live/2043150/la2_main/bitrate_2.m3u8
+
+#EXTINF:-1 group-title="ESPAÑA" tvg-logo="https://raw.githubusercontent.com/LaQuay/TDTChannels/master/common/img/antena3.png", Antena 3
+https://atresmedia-live.secure.footprint.net/live/antena3/index.m3u8
+
+# --- CANALES DE PERÚ ---
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_de_Latina_Televisi%C3%B3n.png", Latina TV
+https://live-latina.akamaized.net/hls/live/2034035/latina/master.m3u8
+
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/TV_Per%C3%BA_Logo_2019.png", TV Perú
+https://73266e746a48.us-east-1.playback.live-video.net/api/video/v1/us-east-1.282845893322.channel.9R5mCqXvXmCj.m3u8
+
+# --- PELÍCULAS (CINE GRATIS LEGAL) ---
+#EXTINF:-1 group-title="PELÍCULAS" tvg-logo="https://images.pluto.tv/channels/5ed6607d7f763e000780213b/featuredImage.jpg", Pluto TV Cine Estelar
+https://service-stitcher.clusters.pluto.tv/stitch/v1/m3u8/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&deviceDNT=0&deviceId=1&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExternalAdIframe=true&is_longform=0&sid=1&userId=
+
+#EXTINF:-1 group-title="PELÍCULAS" tvg-logo="https://images.pluto.tv/channels/5ed660a92d354b000787e91d/featuredImage.jpg", Rakuten TV Acción
+https://rakuten-action-3-es.samsung.wurl.tv/playlist.m3u8
